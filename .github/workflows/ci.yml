@@ -11,3 +11,6 @@ jobs:
 
       - name: Vérifier la balise title
         run: grep -q "<title>" index.html
+
+      - name: Vérifier la balise h1
+        run: grep -q "<h1>" index.html
